@@ -15,13 +15,13 @@ export const experience: Experience[] = [
       "Supported and guided fellow developers through technical discussions, code reviews, and implementation guidance.",
       "Contributed to Agile development workflows and CI/CD processes using tools such as Jenkins and Jira.",
     ],
-    technologies: ["React", "JavaScript", "TypeScript", "Jest", "Jenkins"],
+    technologies: ["React", "JavaScript", "Jest", "Jenkins", "Kubernetes", "Jira", "Confluence", "Bitbucket", "Figma", "Docker"],
   },
   {
     company: "Cognizant",
     role: "Frontend Developer",
-    location: "United States",
-    period: "June 2021 – September 2022",
+    location: "Tampa, FL",
+    period: "June 2021 - September 2022",
     description:
       "Developed responsive web applications using React, translating design requirements into functional and user-friendly interfaces.",
     highlights: [

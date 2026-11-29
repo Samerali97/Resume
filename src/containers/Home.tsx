@@ -41,7 +41,7 @@ const HomeContainer = () => {
 
           <p className="text-muted mt-8 max-w-2xl text-base leading-8 sm:text-lg">
             Senior Software Engineer specializing in frontend engineering, with
-            expertise in React, TypeScript, and building scalable, reusable user
+            expertise in React, and building scalable, reusable user
             interfaces.
           </p>
 

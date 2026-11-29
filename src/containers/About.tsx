@@ -1,4 +1,4 @@
-import { Code2, Layers3, Gauge, Users } from "lucide-react";
+import { RefreshCw, MessageCircle, Users, BookOpen } from "lucide-react";
 import Container from "../components/PageContent/Container";
 import Card from "../components/UI/Card";
 import SectionHeading from "../components/Headers/SectionHeading";
@@ -6,28 +6,28 @@ import Reveal from "../components/Animations/Reveal";
 
 const focusAreas = [
   {
-    icon: Code2,
-    title: "Frontend Engineering",
+    icon: RefreshCw,
+    title: "Adaptability",
     description:
-      "Building modern web applications with React, TypeScript, and JavaScript.",
+      "Staying flexible, embracing new challenges, and adjusting as needs evolve.",
   },
   {
-    icon: Layers3,
-    title: "Reusable Architecture",
+    icon: MessageCircle,
+    title: "Communication",
     description:
-      "Creating scalable component systems and maintainable frontend architectures.",
-  },
-  {
-    icon: Gauge,
-    title: "Performance & Quality",
-    description:
-      "Improving application performance, accessibility, and overall user experience.",
+      "Listening, sharing ideas clearly, and keeping collaboration productive.",
   },
   {
     icon: Users,
-    title: "Collaboration",
+    title: "Teamwork",
     description:
-      "Working closely with cross-functional teams to deliver reliable software.",
+      "Working together to combine perspectives and deliver thoughtful solutions.",
+  },
+  {
+    icon: BookOpen,
+    title: "Continuous Learning",
+    description:
+      "Continuing to grow as a developer and sharing what I learn with others.",
   },
 ];
 
@@ -38,38 +38,37 @@ const AboutContainer = () => {
         <Reveal>
           <SectionHeading
             eyebrow="About Me"
-            title="A little about my journey"
-            description="My approach to building software and what drives me as an engineer."
+            title="A little about me"
+            description="The experiences, interests, and values I bring to the work I do."
           />
         </Reveal>
 
         <div className="grid items-start gap-12 lg:grid-cols-[1.2fr_0.8fr]">
-          {/* Professional Introduction */}
           <Reveal delay={0.15}>
             <div className="text-muted space-y-6 text-base leading-8">
               <p>
-                I'm a Senior Software Engineer specializing in frontend
-                engineering, with a strong focus on building scalable,
-                responsive, and maintainable web applications.
+                I was born and raised in Louisville, Kentucky, and graduated
+                from the University of South Florida in December 2020. A fun
+                fact about me: while living in Jordan, I played professional
+                basketball on the Jordan national team.
               </p>
 
               <p>
-                Throughout my experience at JPMorgan Chase and Cognizant, I've
-                worked on developing reusable UI components, improving
-                application quality, and translating complex requirements into
-                intuitive user experiences.
+                I started learning React in 2018 and have worked with it ever
+                since. I enjoy continuing to learn beyond frontend development,
+                including exploring backend development with Java Spring Boot
+                and pursuing certifications across AWS and Microsoft.
               </p>
 
               <p>
-                I enjoy working across the frontend development lifecycle, from
-                designing component architecture to implementing polished
-                interfaces and collaborating with teams to deliver impactful
-                solutions.
+                I'm a multitasker who values adaptability, communication, and
+                teamwork. My goal is to keep learning, teach others, and bring
+                ideas together in creative ways to find better solutions for
+                clients and deliver results everyone feels good about.
               </p>
             </div>
           </Reveal>
           <Reveal delay={0.3}>
-            {/* Technical Focus */}
             <div className="grid gap-4 sm:grid-cols-2">
               {focusAreas.map((area) => {
                 const Icon = area.icon;

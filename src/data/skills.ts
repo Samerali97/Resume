@@ -26,7 +26,7 @@ export const skillCategories: SkillCategory[] = [
     skills: ["Git", "GitHub", "Jenkins", "Jira", "Vite", "npm", "Agile"],
   },
   {
-    title: "Backend & APIs",
+    title: "Backend Development & APIs",
     description:
       "Expanding into backend development and full-stack engineering.",
     skills: ["Java", "Spring Boot", "REST APIs"],
